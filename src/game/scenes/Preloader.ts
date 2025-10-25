@@ -29,10 +29,17 @@ export class Preloader extends Scene
 
     preload ()
     {
-        //  Load the assets for the game - Replace with your own assets
+        //  Load the assets for the game
         this.load.setPath('assets');
 
-        this.load.image('logo', 'logo.png');
+        // Load UI assets
+        this.load.image('logo', 'ui/logo.svg');
+        this.load.image('game-background', 'ui/bomb-pattern.png');
+        this.load.image('button', 'ui/button.svg');
+        this.load.image('mascot', 'ui/mascot.png');
+        
+        // Load existing assets
+        this.load.image('background', 'bg.png');
     }
 
     create ()
