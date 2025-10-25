@@ -1,12 +1,12 @@
-# Phaser Vite TypeScript Template
+# Ticker Bomb - Landing Page
 
-This is a Phaser 3 project template that uses Vite for bundling. It supports hot-reloading for quick development workflow, includes TypeScript support and scripts to generate production-ready builds.
+This is the landing page for Ticker Bomb, a crypto-themed minesweeper-like game. The landing page is built with Phaser 3 and TypeScript, using Vite for bundling.
 
-**[This Template is also available as a JavaScript version.](https://github.com/phaserjs/template-vite)**
+## About Ticker Bomb
 
-### Versions
+Ticker Bomb is an exciting crypto-based game inspired by Minesweeper. Players take turns clicking on squares, trying to avoid the hidden bombs. Bet your crypto tokens and compete against other players. The last player to click without hitting a bomb wins the pot!
 
-This template has been updated for:
+### Built With
 
 - [Phaser 3.90.0](https://github.com/phaserjs/phaser)
 - [Vite 6.3.1](https://github.com/vitejs/vite)
@@ -156,3 +156,4 @@ Created by [Phaser Studio](mailto:support@phaser.io). Powered by coffee, anime, 
 The Phaser logo and characters are &copy; 2011 - 2025 Phaser Studio Inc.
 
 All rights reserved.
+# bomb
